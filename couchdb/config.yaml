@@ -1,5 +1,5 @@
 name: CouchDB
-version: "3.5.3-2"
+version: "3.5.4-1"
 slug: couchdb
 description: Official Apache CouchDB with persistent storage and Obsidian LiveSync defaults
 url: https://github.com/autofeet/ha-couchdb/tree/main/couchdb

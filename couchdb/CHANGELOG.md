@@ -1,3 +1,8 @@
+## 3.5.4-1
+
+- Update the official CouchDB base image from 3.5.3 to 3.5.4.
+- Review container CI and back up before upgrading.
+
 ## 3.5.3-2
 
 - Add the upstream CouchDB icon to the HA store and app list.

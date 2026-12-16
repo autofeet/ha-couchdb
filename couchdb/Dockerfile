@@ -1,4 +1,4 @@
-FROM couchdb:3.5.3
+FROM couchdb:3.5.4
 
 USER root
 RUN apt-get update \
